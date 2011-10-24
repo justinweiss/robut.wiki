@@ -1,0 +1,1 @@
+* **(https://github.com/burtlo/robut-quiz)[robut-quiz]**: A plugin that allows you to ask questions and collect the results from all participants within the chatroom.
