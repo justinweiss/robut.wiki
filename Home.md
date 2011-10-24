@@ -1,3 +1,3 @@
 Welcome to the robut wiki!
 
-* [[Plugins]]
+* [[Robut Plugins]]
