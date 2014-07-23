@@ -5,3 +5,4 @@ Once you write your awesome robut plugin, add it to this page! Add yours in alph
 * **[robut-rdio](https://github.com/radamant/robut-rdio)**: A plugin for searching and playing music using the Rdio music service.
 * **[robut-roulette](https://github.com/richard4339/robut-roulette)**: A plugin for a simple russian roulette style game.
 * **[robut-weather](https://github.com/richard4339/robut-weather)**: A plugin to retrieve the weather from [Weather Underground](http://www.wunderground.com/).
+* **[robut-namaste](https://github.com/Jhloa2/robut-namaste)**: A plugin to display random quote from [Stayoutofmynamastespace](http://www.stayoutofmynamastespace.com).
